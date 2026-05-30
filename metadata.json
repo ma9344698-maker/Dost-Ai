@@ -1,0 +1,6 @@
+{
+  "name": "Dost AI",
+  "description": "An expert multilingual AI Assistant and companion powered by Gemini, designed for natural conversations, explanations, translation, and creative prompts in Urdu, Hindi, and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
